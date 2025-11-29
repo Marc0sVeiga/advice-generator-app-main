@@ -1,0 +1,103 @@
+body {
+    font-family: "Outfit", sans-serif;
+}
+
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--page-background);
+    min-height: 100vh;
+    min-height: 100dvh;
+    padding: 20px;
+
+}
+
+.gerador-de-conselhos {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+
+
+    width: 100%;
+    max-width: 460px;
+    min-height: 280px;
+    /* Espaçamento */
+    background-color: var(--card-background);
+    border-radius: 15px;
+
+    gap: 20px;
+    padding: 40px 20px;
+
+
+
+    /* Texto */
+    text-align: center;
+}
+
+.ordem-mensagem {
+    color: var(--accent-color);
+    font-size: 11px;
+    letter-spacing: 0.3em;
+}
+
+.mensagem {
+    color: var(--primary-text);
+    font-size: 27px;
+    font-weight: 400;
+}
+
+.divisores {
+    padding-top: 0.3em;
+    width: 100%;
+}
+
+.image-divisor img {
+    width: 100%;
+    height: auto;
+    max-width: 100%;
+    /* Nunca ultrapassa o container */
+}
+
+.icone-dice {
+
+
+    display: flex;
+    position: absolute;
+    justify-content: center;
+    align-items: center;
+
+
+    /* posição em relação a onde foi criado tem relação com: position:absolute, pois sem estar destacado acima nao dá pra fazer ele sair do container pai */
+
+    bottom: -25px;
+    left: 50%;
+    transform: translateX(-50%);
+
+    background-color: var(--accent-color);
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+
+}
+
+@media (min-width: 768px) {
+    .mensagem {
+        font-size: 32px;
+    }
+
+    .gerador-de-conselhos {
+        padding: 50px 40px;
+    }
+}
+
+@media (max-width: 320px){
+    .mensagem {
+        font-size: 22px;
+    }
+
+    .gerador-de-conselhos {
+        padding: 30px 15px
+    }
+
+}

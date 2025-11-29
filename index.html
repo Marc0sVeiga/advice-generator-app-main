@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" sizes="32x32" href="./src/images/favicon-32x32.png">
+  <link rel="stylesheet" href="variables.css">
+  <link rel="stylesheet" href="./src/css/reset.css">
+  <link rel="stylesheet" href="./src/css/style.css">
+  
+  <title>Frontend Mentor | Advice generator app</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght@800&family=Manrope:wght@200..800&family=Outfit:wght@100..900&display=swap"
+    rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- Melhorar acessibilidade -->
+  <main>
+    <section class="gerador-de-conselhos" role="region" aria-label="Gerador de conselhos">
+
+      <h1 class="ordem-mensagem">ADVICE #<span id="advice-number">117</span></h1>
+
+      <blockquote class="mensagem" id="advice-text">
+        "It is easy to sit up and take notice what's diffifult is getting up and taking action."
+      </blockquote>
+
+      <div class="divisores">
+        <picture class="image-divisor">
+          <source srcset="./src/images/pattern-divider-mobile.svg" media="(max-width: 768px)">
+          <img src="./src/images/pattern-divider-desktop.svg" alt="Divisor decorativo">
+        </picture>
+      </div>
+
+      <button class="icone-dice" aria-label="Gerar novo conselho">
+        <img class="icone-image" src="./src/images/icon-dice.svg" alt="Ícone de dado">
+      </button>
+
+    </section>
+  </main>
+
+</body>
+
+</html>

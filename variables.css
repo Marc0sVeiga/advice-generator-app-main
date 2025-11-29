@@ -1,0 +1,6 @@
+:root{
+    --primary-text: hsl(193,38%,86%);
+    --accent-color: hsl(150,100%,60%);
+    --card-background: hsl(217,19%,24%);
+    --page-background: hsl(218,23%,16%);
+}
